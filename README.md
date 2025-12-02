@@ -1,7 +1,7 @@
-# Karesz kijut II.
+# Karesz csatornázik I. 
 Karesz azt a feladatot kapta, hogy takarítsa ki a csatornarendszert. 
-Ez most egy egyszerűbb csatornarendszer, mert nincsenek benne elágazások, viszont körbeér.
-Figyelj arra, hogy Karesz ne bolyongjon örökké a csatornarendszerben!
+Ez most egy egyszerűbb csatornarendszer, mert **nincsenek benne elágazások**, viszont **körbeér**.
+Figyelj arra, hogy Karesz **ne bolyongjon örökké** a csatornarendszerben!
 
 Ebben a feladatban **nem lehet ultrahang szenzorokat használni!**
 
