@@ -1,9 +1,7 @@
 # Karesz kijut II.
-Karesz álljon ki a pálya szélére és szívjon egy kis friss levegőt! Ha elér a pálya szélére, 
-akkor mondjon valamit, ami tartalmazza azt a stringet, hogy "Milyen szép a kilátás!"
-
-A pálya széle véletlenszerűen van elhelyezve a pálya sarkaiban úgy, hogy Karesz még pont kiférjen.
-Karesz kezdeti pozíciója és iránya is véletlenszerű. 
+Karesz azt a feladatot kapta, hogy takarítsa ki a csatornarendszert. 
+Ez most egy egyszerűbb csatornarendszer, mert nincsenek benne elágazások, viszont körbeér.
+Figyelj arra, hogy Karesz ne bolyongjon örökké a csatornarendszerben!
 
 Ebben a feladatban **nem lehet ultrahang szenzorokat használni!**
 
